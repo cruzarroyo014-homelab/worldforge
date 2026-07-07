@@ -4,3 +4,5 @@
 
 [node name="Game" type="Node" unique_id=1424606019]
 script = ExtResource("1_2ywwt")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=309396520]

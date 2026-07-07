@@ -9,4 +9,4 @@ extends Resource
 
 @export var current_day: int = 1
 
-@export var seed: int = 0
+@export var world_seed: int = 0

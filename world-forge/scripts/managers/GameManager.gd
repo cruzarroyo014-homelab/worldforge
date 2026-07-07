@@ -11,10 +11,13 @@ func _ready():
 	var WorldStateScript = preload("res://scripts/world/WorldState.gd")
 	world_state = WorldStateScript.new()
 	world_state.world_name = "WorldForge Test World"
-	world_state.seed = randi()
+	world_state.world_seed = randi()
 
-	print("World:", world_state.world_name)
-	print("Seed:", world_state.seed)
+	var rng := RandomNumberGenerator.new()
+	rng.randomize()
+
+	world_state.world_name = "WorldForge Test World"
+	world_state.world_seed = rng.randi()
 
 	# Create the simulation clock
 	simulation_clock = preload("res://scripts/managers/SimulationClock.gd").new()
