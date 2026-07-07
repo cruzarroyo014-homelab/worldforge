@@ -8,11 +8,7 @@ func _ready():
 	print("=== WorldForge Engine Initialized ===")
 
 	# Create the world's persistent data
-	var WorldStateScript = preload("res://scripts/world/WorldState.gd")
-	world_state = WorldStateScript.new()
-	world_state.world_name = "WorldForge Test World"
-	world_state.world_seed = randi()
-
+	world_state = WorldState.new()
 	var rng := RandomNumberGenerator.new()
 	rng.randomize()
 
@@ -24,6 +20,10 @@ func _ready():
 	add_child(simulation_clock)
 
 	simulation_clock.tick.connect(_on_simulation_tick)
+	
+	var terrain_generator := TerrainGenerator.new()
+	
+	world_state.terrain_data = terrain_generator.generate(20, 20)
 
 func _on_simulation_tick(tick_number):
 	world_state.current_tick = tick_number

@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://cjybet2mwmor4" path="res://scripts/world/WorldManager.gd" id="1_5qbjp"]
 
-[node name="Node2D" type="Node" unique_id=1310858005]
+[node name="World" type="Node2D" unique_id=1781769903]
 script = ExtResource("1_5qbjp")

@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://inndeieibt5d"]
 
 [ext_resource type="PackedScene" uid="uid://bhikjo3gd38i3" path="res://scenes/scenes.tscn" id="1_jdllu"]
+[ext_resource type="PackedScene" uid="uid://bji3ph1xrapqb" path="res://scenes/world/World.tscn" id="2_0wfyh"]
 
 [node name="Game" unique_id=1424606019 instance=ExtResource("1_jdllu")]
+
+[node name="World" parent="." index="1" unique_id=1310858005 instance=ExtResource("2_0wfyh")]
