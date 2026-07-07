@@ -1,0 +1,11 @@
+extends Resource
+
+@export var world_name: String = "New World"
+
+@export var current_tick: int = 0
+
+@export var current_year: int = 1
+
+@export var current_day: int = 1
+
+@export var seed: int = 0
