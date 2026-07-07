@@ -1,3 +1,4 @@
+class_name WorldState
 extends Resource
 
 @export var world_name: String = "New World"

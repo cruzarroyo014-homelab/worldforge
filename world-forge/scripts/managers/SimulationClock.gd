@@ -1,3 +1,4 @@
+class_name SimulationClock
 extends Node
 
 signal tick(simulation_tick: int)
@@ -15,7 +16,4 @@ func _process(delta):
 	while accumulator >= tick_length:
 		accumulator -= tick_length
 		current_tick += 1
-
-		print("Simulation Tick:", current_tick)
-
 		tick.emit(current_tick)
