@@ -23,7 +23,7 @@ func _ready():
 	
 	var terrain_generator := TerrainGenerator.new()
 	
-	world_state.terrain_data = terrain_generator.generate(20, 20)
+	world_state.terrain_data = terrain_generator.generate(100, 100)
 
 func _on_simulation_tick(tick_number):
 	world_state.current_tick = tick_number

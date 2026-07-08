@@ -1,4 +1,4 @@
-class_name CameraController
+class_name WorldCamera
 extends Camera2D
 
 @export var move_speed: float = 600.0

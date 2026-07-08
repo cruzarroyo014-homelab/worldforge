@@ -2,7 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://bhikjo3gd38i3" path="res://scenes/scenes.tscn" id="1_jdllu"]
 [ext_resource type="PackedScene" uid="uid://bji3ph1xrapqb" path="res://scenes/world/World.tscn" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://can337mjvhyax" path="res://scripts/world/CameraController.gd" id="2_sugp2"]
 
 [node name="Game" unique_id=1424606019 instance=ExtResource("1_jdllu")]
+
+[node name="Camera2D" parent="." index="0" unique_id=309396520]
+script = ExtResource("2_sugp2")
 
 [node name="World" parent="." index="1" unique_id=1310858005 instance=ExtResource("2_0wfyh")]
